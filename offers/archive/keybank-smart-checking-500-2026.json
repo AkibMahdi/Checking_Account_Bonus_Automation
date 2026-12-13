@@ -103,7 +103,8 @@
     "verification_method": "hand_entered",
     "confidence": "medium",
     "verified_by": "akib",
-    "content_hash": null
+    "content_hash": null,
+    "archived_on": "2026-12-13"
   },
   "data_points": [],
   "notes": "Cooldown is unstated by every source found — planner treats unknown cooldown as a caveat, not a pass."
